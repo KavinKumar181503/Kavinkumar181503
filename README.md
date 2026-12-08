@@ -1,6 +1,6 @@
 # Hi, I'm Kavin Kumar B 👋
 
-###Data Analyst | Engineering Graduate
+#Data Analyst | Engineering Graduate
 
 Welcome to my GitHub profile! I'm an Engineering Graduate passionate about Data Analytics, Business Intelligence, and transforming raw data into meaningful insights.
 
